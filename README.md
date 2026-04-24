@@ -50,14 +50,7 @@ This setup ensures **instant response** and reliable operation for teleoperation
 - No programming required for operation  
 - Real-time response  
 - Cost-effective solution  
-- Reliable wired communication  
-
-## Future Enhancements
-
-- Wireless remote control  
-- Microcontroller integration  
-- IoT-based monitoring and control  
-- Computer/GUI-based interface  
+- Reliable wired communication   
 
 ## License
 
